@@ -1,0 +1,6 @@
+{
+  "name": "Waypulse Live Tracker",
+  "description": "Real-time mobile GPS tracking platform with interactive Google Maps streets, real-world places discovery, route calculation, and REST/WebSocket tracking API.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
